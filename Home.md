@@ -1,1 +1,1 @@
-Welcome to the learntouselinux wiki!
+Branch strategy - <name>-<issue#>-<brief description>
