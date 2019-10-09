@@ -1,1 +1,1 @@
-Branch strategy - <name>-<issue number>-<description>
+Branch strategy - > <name>-<issue number>-<description> > 
